@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "SHOP_2026-12-12T06:24:32.376846+00:00",
+    "symbol": "SHOP",
+    "timestamp": "2026-12-12T06:24:32.376846+00:00",
+    "entry_price": 161.45,
+    "score": 70,
+    "timing": "EARLY",
+    "volume": 27.06724278060886,
+    "acceleration": 2.006184815915514,
+    "change30": 3.939998712418706,
+    "category": "NINGUNO",
+    "news_bonus": 0,
+    "completed": false,
+    "hit_5": false,
+    "hit_10": false,
+    "hit_15": false
+  }
+]
